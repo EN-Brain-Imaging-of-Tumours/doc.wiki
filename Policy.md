@@ -2,7 +2,7 @@
 
 The repository is managed by a team of 5 elected "responsible data Managers" who are members being data depositor. The management team is elected for 3 years among all data depositors. Decisions are taken by majority vote.
 
-## Depositors
+## Repository Management
 
 Any researcher that deposit a full dataset (as agreed at the time of deposit by the management team) becomes a depositor and can be asked to be part of the management team. This allows to minimize potential conflicts of interest and ensures good management / data access for all. 
 
