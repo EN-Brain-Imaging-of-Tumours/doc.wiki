@@ -19,7 +19,7 @@ By maximising data access, we ensure maximum use of the data by the research com
 
 ## Data access for contributors
 
-Contributors to the repository have a one-year advance on data access, and this is made permanent (once you deposit data you become a contributor forever)
+Contributors to the repository have a one-year advance on data access, and this is made permanent (once you deposit data you become a contributor forever). Note that if you are working in the industry, the same restriction applies as for non-contributors.
 
 ## Monitoring the Database’s systems and procedures
 
