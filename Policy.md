@@ -39,5 +39,5 @@ Participants’  metadata will only contain clinical scores and/or surgical outc
 
 Users can download the data for whatever reason they see fit. Data access is only restricted to being a researcher in academia or industry. Some datasets might be restricted to academia by a non-commercial license. Upon registration, user accounts are set to be able to access or not, such datasets.
 
-Data usage is however limited by licences and/or user agreements. The repository is structured around projects, each project sharing data independently but using the Brain Imaging Data Structure (http://bids.neuroimaging.io/). In each project, there is a licence and/or user agreement and users must conform to those, which might differ between projects.
+Data usage is however limited by licences and/or user agreements. The repository is structured around projects, each project sharing data independently but using the Brain Imaging Data Structure (http://bids.neuroimaging.io/). In each project, there is a licence and/or user agreement and users must conform to those, which might differ between projects. **As a contributor** we suggest to use an open licence like [ODbL](https://opendatacommons.org/licenses/odbl/summary/) but this is left to you.
 
