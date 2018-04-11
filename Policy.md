@@ -21,6 +21,10 @@ By maximising data access, we ensure maximum use of the data by the research com
 
 Contributors to the repository have a one-year advance on data access, and this is made permanent (once you deposit data you become a contributor forever). Note that if you are working in the industry, the same restriction applies as for non-contributors.
 
+## Free to use
+
+Data access and deposit is free. If you plan to use enbit in for future research, we would welcome a contribution which would typically cover basic infrastructure (small cost) - just email us to discuss details.
+
 ## Monitoring the Database’s systems and procedures
 
 Every data access will be logged, i.e. the name of the person accessing data, the data accessed and the date will be stored indefinitely. Log files are not monitored but could be accessed for audit purposes. 
