@@ -23,7 +23,7 @@ Contributors to the repository have a one-year advance on data access, and this 
 
 ## Free to use
 
-Data access and deposit is free. If you plan to use enbit in for future research, we would welcome a contribution which would typically cover basic infrastructure (small cost) - just email us to discuss details.
+Data access and deposit is free. If you plan to use enbit for a future research, we would welcome a contribution which would typically cover basic infrastructure (small cost) - just email us to discuss details.
 
 ## Monitoring the Database’s systems and procedures
 
