@@ -1,6 +1,6 @@
 # ENBIT policy
 
-The repository is managed by a team of 5 elected "responsible data Managers" who are members being data depositor a.k.a *contributors*. The management team is elected for 3 years among all data depositors. Decisions are taken by majority vote.
+The repository is managed by a team of 5 elected "[responsible data managers](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Responsible-Data-Managers)"who are members being data depositor a.k.a *contributors*. The management team is elected for 3 years among all data depositors. Decisions are taken by majority vote.
 
 ## Repository Management
 
