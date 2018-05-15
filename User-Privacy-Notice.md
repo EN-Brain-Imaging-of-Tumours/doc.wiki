@@ -1,4 +1,4 @@
-# User personal data
+# User personal data collected
 
 To access the repository, registration is mandatory. We (ENBIT repository IT) collect and keep your name, professional address, and e-mail. Your password is stored using a unique encryption key, meaning we cannot read/access it.
 
