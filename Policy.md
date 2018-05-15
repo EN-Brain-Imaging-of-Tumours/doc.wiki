@@ -10,7 +10,7 @@ The management team includes 5 contributors - once a request is made to access t
 
 ## Data access for non-contributors
 
-To gain access to the repository, users will have to register [(see what happens to your user personal data here)](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/User-personal-data-management). The registration follows a simple 2 steps procedure:
+To gain access to the repository, users will have to register [(see what happens to your user personal data here)](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/User-Privacy-Notice). The registration follows a simple 2 steps procedure:
  
 1 – future users register on the website giving their name, full professional address and email. 
 2 – the management team verifies that a user is a real person belonging to academia or industry, and if so access will be granted without further questions. If access is denied, an explanation will be given.
