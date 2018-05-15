@@ -6,6 +6,6 @@ To access the repository, registration is mandatory. We (ENBIT repository IT) co
 
 The purpose of collecting and keeping these data is to manage data access to the repository: (1) ensure password-protected login, (2) create a log of who downloaded what, for audit/statistical purposes. 
 
-These data are kept securely and indefinitely on the university server, or until you (the user) ask for deletion. Upon request, your name and email will be anonymized, the professional address substituted with the country name only, which means we will no longer have your personal data reecorded (i.e. they are deleted). The reason for the anonymization procedure is to allow keeping the full log of data download (which would then includes an anonyme ID rather than your name).
+These data are kept securely and indefinitely on the university server, or until you (the user) ask for deletion. Upon request, your name and email will be anonymized, the professional address substituted with the country name only, which means we will no longer have your personal data recorded (i.e. they are deleted). The reason for the anonymization procedure is to allow keeping the full log of data download, which would then includes an anonyme ID rather than your name. If you have concerns about how we handle your personal data, you can contact the [UK Information Commisioners' Office](https://ico.org.uk/for-the-public/raising-concerns/)
 
 
