@@ -4,6 +4,6 @@ To access the repository, registration is mandatory. We (ENBIT repository IT) co
 
 # User data purpose and management
 
-The purpose of collecting and keeping these data is to manage data access to the repository: (1) ensure password-protected login, (2) create a log of who downloaded what, for audit/statistical purposes. These data are kept securely and indefinively on the university server, or until you (the user) ask for deletion.
+The purpose of collecting and keeping these data is to manage data access to the repository: (1) ensure password-protected login, (2) create a log of who downloaded what, for audit/statistical purposes. These data are kept securely and indefinitely on the university server, or until you (the user) ask for deletion.
 
 
