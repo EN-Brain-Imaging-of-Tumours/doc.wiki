@@ -23,6 +23,8 @@ Following clinical recommendations:
 * resting state fMRI
 * [task fMRI](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/task-fMRI-for-brain-tumour-presurgical-mapping)
 * paradigm design to be discussed / harmonized
+ => Language and motor are essential
+ => Attention, memory etc. are more research-oriented
 * vascular response mapping (CVR) and/or hrf retrieval
 
 ## recommended post-processing
