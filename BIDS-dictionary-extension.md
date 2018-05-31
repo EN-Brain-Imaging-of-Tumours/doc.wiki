@@ -9,6 +9,7 @@ This document describes the additional fields to use either in file names or in 
 Gender   
 Handedness (for example using Edinburgh Handedness Inventory, range -1 [left] to 1 [right])  
 Tumour histopathology WHO 2007  
+Tumour grade  
 Tumour molecular classification   WHO 2016  
 Tumour volume (for example calculated from tumour lesion mask)  
 Tumour location in [x,y,z] coordinate mm mni space  
