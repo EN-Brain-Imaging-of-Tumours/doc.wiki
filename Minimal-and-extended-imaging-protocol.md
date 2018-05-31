@@ -14,4 +14,6 @@ Following clinical recommendations:
 ## extended protocol
 * DWI for structural connectivity, the minimum number of directions is
 * resting state fMRI
-* task fMRI
+* [task fMRI](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/task-fMRI-for-brain-tumour-presurgical-mapping)
+* vascular response mapping (CVR) and/or hrf retrieval
+
