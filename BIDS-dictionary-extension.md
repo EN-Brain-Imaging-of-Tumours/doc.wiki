@@ -6,6 +6,7 @@ This document describes the additional fields to use either in file names or in 
   
 [Age of radiological diagnosis]  
 [Age at scanning]   
+[Estimated age of 1st symptomes]
 Gender   
 Handedness (for example using Edinburgh Handedness Inventory, range -1 [left] to 1 [right])  
 Tumour histopathology WHO 2007  
