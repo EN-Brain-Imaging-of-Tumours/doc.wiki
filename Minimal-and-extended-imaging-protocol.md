@@ -10,7 +10,7 @@ Following clinical recommendations:
 * T2w (resolution 1mm^3)
 * FLAIR (resolution 1mm^3)
 * DWI (resolution 3mm tra)
-* DSC perfusion (resolution 4mm tra)
+* DSC perfusion (resolution 3-6mm tra)
 
 * Existing protcols from centers (e.g. Swiss, Austrian, Munich, Tilburg) to be gathered
 * clinical assessement
