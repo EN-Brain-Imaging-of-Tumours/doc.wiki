@@ -1,4 +1,4 @@
-# what are the useful imaging sequences?
+# what are the useful imaging sequences and associated metadata?
 
 ## minimal dataset
 
@@ -7,6 +7,9 @@ Following clinical recommendations:
 * T2w
 * DWI
 * T1w contrast enhanced  
+* clinical assessement
+* neuropsychilogical assessement
+
 
 ## extended protocol
 * DWI for structural connectivity, the minimum number of directions is
