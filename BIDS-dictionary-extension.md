@@ -11,14 +11,14 @@ Handedness (for example using Edinburgh Handedness Inventory, range -1 [left] to
 Tumour histopathology WHO 2007  
 Tumour molecular classification   WHO 2016  
 Tumour volume (for example calculated from tumour lesion mask)  
-Tumour location in [x,y,z] coordinate mm mni space
-resection none full or partial resection 
-pre-surgical interventions chemotherapy/radiotherapy
-overall survival time in weeks from radio diagnosis to death
+Tumour location in [x,y,z] coordinate mm mni space  
+resection none full or partial resection  
+pre-surgical interventions chemotherapy/radiotherapy  
+overall survival time in weeks from radio diagnosis to death  
 progression free survival time in weeks from radio diagnosis to 1st recurrence  
-follow-up time time in weeks from radio diagnosis to last data collection if no death
-RANO score https://radiopaedia.org/articles/rano-criteria-for-glioblastoma
-KPS https://virtualtrials.com/karnofsky.cfm
+follow-up time time in weeks from radio diagnosis to last data collection if no death  
+RANO score https://radiopaedia.org/articles/rano-criteria-for-glioblastoma    
+KPS https://virtualtrials.com/karnofsky.cfm  
 
 Standard reporting ??  
 
