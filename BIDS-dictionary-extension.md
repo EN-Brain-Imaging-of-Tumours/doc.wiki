@@ -4,20 +4,24 @@ This document describes the additional fields to use either in file names or in 
 
 ## Participant.tsv
   
-[Age of radiological diagnosis]
-[Age at scanning] 
-Gender  
+[Age of radiological diagnosis]  
+[Age at scanning]   
+Gender   
 Handedness (for example using Edinburgh Handedness Inventory, range -1 [left] to 1 [right])  
-Tumour histopathology WHO 2007
-Tumour molecular classification   WHO 2016
+Tumour histopathology WHO 2007  
+Tumour molecular classification   WHO 2016  
 Tumour volume (for example calculated from tumour lesion mask)  
-Tumour location in [x,y,z] coordinaye mm mni space
+Tumour location in [x,y,z] coordinate mm mni space
 resection none full or partial resection 
 pre-surgical interventions chemotherapy/radiotherapy
+overall survival time in weeks from radio diagnosis to death
+progression free survival time in weeks from radio diagnosis to 1st recurrence  
+follow-up time time in weeks from radio diagnosis to last data collection if no death
+
 Standard reporting ??  
 
 
-Dataset_description.json (this is for the all dataset)
+Dataset_description.json 
 
 Values must be from  
 http://www.ontobee.org/ontology/DOID?iri=http://purl.obolibrary.org/obo/DOID_3073
