@@ -17,6 +17,8 @@ pre-surgical interventions chemotherapy/radiotherapy
 overall survival time in weeks from radio diagnosis to death
 progression free survival time in weeks from radio diagnosis to 1st recurrence  
 follow-up time time in weeks from radio diagnosis to last data collection if no death
+RANO score https://radiopaedia.org/articles/rano-criteria-for-glioblastoma
+KPS https://virtualtrials.com/karnofsky.cfm
 
 Standard reporting ??  
 
