@@ -1,24 +1,19 @@
 This document describes the additional fields to use either in file names or in json file
 
-# Tumour Terminology 
-Let’s use BioPortal for tumour terminology  (http://bioportal.bioontology.org/ontologies/DOID?p=classes&conceptid=DOID%3A1319)
-
 # metadata
 
 ## Participant.tsv
   
-Date of Birth  
-Country of residence  
-Country of origin  
+[Age of radiological diagnosis]
+[Age at scanning] 
 Gender  
 Handedness (for example using Edinburgh Handedness Inventory, range -1 [left] to 1 [right])  
-Tumour type  
-Tumour Grade  
+Tumour histopathology WHO 2007
+Tumour molecular classification   WHO 2016
 Tumour volume (for example calculated from tumour lesion mask)  
-Tumour location (in terms of lobes or supra- vs. subtentorial [I have a couple of subtentorial tumors in brainstem and cerebellum])  
-Genetic/molecular info (1p/19q LOH, MGMT, IDH mutation, p53 mutation, EGFR mutation)  
-Surgical intervention scheduled (full resection, partial resection, biopsy)  
-Interventions prior to neuroimaging (prior neurosurgery/chemotherapy/radiotherapy)  
+Tumour location in [x,y,z] coordinaye mm mni space
+resection none full or partial resection 
+pre-surgical interventions chemotherapy/radiotherapy
 Standard reporting ??  
 
 
