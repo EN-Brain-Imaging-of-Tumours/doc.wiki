@@ -8,7 +8,14 @@ In the morning, we had several talks, which were a good opportunity for us the d
 
 ## Minimal Data
 
+One of the afternoon group worked on the minimal data set, [minimal and extended](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Minimal-and-extended-imaging-protocol) that is minimum that would include most advanced MRI imaging: functional, diffusion, and vascular imaging.
 
 ## Metadata
 
+Before the workshop, we had some questions on how to share genetic data, which led to a separate full [BIDS genetic extension](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/BIDS-genetics). During the workshop, we focused on additional information about patients that are interesting to gather to either better characterize changes in the brain or build better predictive models. Again, this work is built as a [brain tumour BIDS extension](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/BIDS-dictionary-extension) to link our work to community standards.
 
+## follow-up
+
+Some work has been initiated on [minimal and extended protocols](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Minimal-and-extended-imaging-protocol) that will be followed-up, hopefully as a white paper.
+
+Additional [BIDS work](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/BIDS-dictionary-extension) on the way, on patient information that will help bringing advanced imaging to the clinical world and conversely, allow sharing more clinical data. 
