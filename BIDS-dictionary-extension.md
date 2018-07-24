@@ -1,8 +1,13 @@
-This document describes the additional fields to use either in file names or in json file
+This document describes the additional fields to use either in file names or in json file.
+Community work is done @ https://tinyurl.com/bids-tumours
 
-# metadata
 
-## Participant.tsv
+---------------------------------------
+this is just some idea to formalize
+
+metadata
+
+Participant.tsv
   
 [Age of radiological diagnosis]  
 [Age at scanning]   
