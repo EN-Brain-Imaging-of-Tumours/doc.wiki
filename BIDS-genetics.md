@@ -51,7 +51,7 @@ This file is the descriptor of the genetic information available.
 
 The key <genetic level> can be "Genetic", "Genomic", "Epigenomic", "Transcriptomic", “Metabolomic”, or "Proteomic"   
   
-The optional key [<analytical approach>] refers to the methodology used in analyse the <genetic level> data, e.g. "SNP Genotypes (Array)", "Methylation (CpG)". Value must be taken from https://www.ncbi.nlm.nih.gov/projects/gapsolr/facets.html / Study / Molecular Data Type  
+The optional key <analytical approach> refers to the methodology used in analyse the <genetic level> data, e.g. "SNP Genotypes (Array)", "Methylation (CpG)". Value must be taken from https://www.ncbi.nlm.nih.gov/projects/gapsolr/facets.html / Study / Molecular Data Type  
   
 The key Sample origin can be <blood>, <saliva>, <brain>, describing from which tissue the genetic information was extracted from  
   
@@ -59,4 +59,4 @@ The optional key <tissue origin> describes the type of tissue analyzed for sampl
   
 The optional key <brain location> refers to the location in space of the tissue type, this can be an <MNI coordinate> or a <label> taken from the [Allen Brain Atlas](http://atlas.brain-map.org/atlas?atlas=265297125#atlas=265297125&plate=112360888&structure=4392&x=40348.15104166667&y=46928.75&zoom=-7&resolution=206.60&z=3)
   
-The optional key [<cell type>] describes the type of cell analyzed, the value must be referenced in the [cell ontology](http://obofoundry.org/ontology/cl.html)
+The optional key <cell type> describes the type of cell analyzed, the value must be referenced in the [cell ontology](http://obofoundry.org/ontology/cl.html)
