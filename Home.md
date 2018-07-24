@@ -12,5 +12,5 @@ ENBIT [policy](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Policy) d
 
 ENBIT [user privacy notice](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/User-Privacy-Notice) informs users how we handle their personal information.
 
-ENBIT [data sharing template](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Policy) is a template that can be used in your research stipulating to the patient that you want to share data, and how this will be done.
+ENBIT [data sharing template](https://github.com/EN-Brain-Imaging-of-Tumours/doc/wiki/Data-sharing-template) is a template that can be used in your research stipulating to the patient that you want to share data, and how this will be done.
 
